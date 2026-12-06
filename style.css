@@ -1,12 +1,19 @@
 html{background:#F7F6F2}
 body{margin:0;padding:56px;color:#1E1E1E;font:15px/1.8 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
-main{margin:min(220px,24vh) 0 0 clamp(0px,42%,620px);max-width:420px}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#9A9994}
+a:hover,a:focus-visible{text-decoration-color:currentColor}
+header{display:flex;justify-content:space-between;gap:24px}
+main{margin:min(220px,24vh) 0 120px clamp(0px,42%,620px);max-width:440px}
 h1{font:inherit;margin:0}
-p{margin:24px 0 0}
-p:first-child{margin-top:0}
-ul{list-style:none;margin:0;padding:0}
-ul+ul,p+ul,h1+ul{margin-top:48px}
-video,img{display:block;width:100%;height:auto;margin-top:40px;background:#ECEBE6}
-@media (max-width:640px){body{padding:28px}main{margin:18vh 0 0 18%}}
+p{margin:20px 0 0}
+ul{list-style:none;margin:40px 0 0;padding:0}
+li+li{margin-top:2px}
+.group{margin-top:40px}
+.group p{margin-top:0}
+figure{margin:40px 0 0}
+figure img,figure video{display:block;width:100%;height:auto;background:#ECEBE6}
+figcaption{margin-top:8px;color:#6B6B66;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:40px}
+.grid video{display:block;width:100%;height:auto;background:#ECEBE6}
+.quiet{color:#6B6B66}
+@media (max-width:640px){body{padding:28px}main{margin:18vh 0 80px 0}}
