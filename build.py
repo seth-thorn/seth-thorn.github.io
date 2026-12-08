@@ -88,9 +88,9 @@ RECENT = [
     ("Aug 2026", "U.S. patent allowed: <i>Acoustic Augmentation of Musical Instruments with an End-Pin</i>."),
     ("Aug 2026", '<a href="https://cdm.link/glitch-n-free-online/">Create Digital Music</a> on Glitch’n: “A $5 modular drum circuit, a free online course, and how it grows into more.”'),
     ("Aug 2026", "The Audio Shoulder Rest is the “Featured Product” in <i>The Strad</i>, August issue."),
-    ("2026", "Qualcomm Foundation funding for Glitch’n."),
-    ("Sept 2025", '“Metaphysics,” from Thorn’s debut album <a href="https://ab-seththorn.bandcamp.com/album/a-curious-doubling-of-terms"><i>A Curious Doubling of Terms</i></a> (Audiobulb Records), on BBC Radio 3’s <a href="https://www.bbc.co.uk/programmes/m002jfr9"><i>Night Tracks</i></a>.'),
-    ("2025", "NIME Highly Commended Paper Award."),
+    ("May 2026", "Qualcomm Foundation funding for Glitch’n."),
+    ("Sep 2025", '“Metaphysics,” from Thorn’s debut album <a href="https://ab-seththorn.bandcamp.com/album/a-curious-doubling-of-terms"><i>A Curious Doubling of Terms</i></a> (Audiobulb Records), on BBC Radio 3’s <a href="https://www.bbc.co.uk/programmes/m002jfr9"><i>Night Tracks</i></a>.'),
+    ("Jun 2025", "NIME Highly Commended Paper Award."),
 ]
 items = "\n".join(f'<li><span class="date">{d}</span>{t}</li>' for d, t in RECENT)
 write("", "", f'<h1>Recently</h1>\n<ul class="recent">\n{items}\n</ul>',
