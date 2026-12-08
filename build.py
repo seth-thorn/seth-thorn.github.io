@@ -83,6 +83,7 @@ def redirect(path, target):
 
 # ---------------- Home: Recently ----------------
 RECENT = [
+    ("Dec 2026", "$59,082 NSF supplement for Glitch’n AI: teens hand-tune the Glitch’n Neuron, a circuit board that listens to the music their circuits make."),
     ("Oct 2026", "Haze, a Glitch Cloud Audio pedal, shown by Gizmo Music at Tokyo Pedal Summit 2026."),
     ("Aug 2026", "U.S. patent allowed: <i>Acoustic Augmentation of Musical Instruments with an End-Pin</i>."),
     ("Aug 2026", '<a href="https://cdm.link/glitch-n-free-online/">Create Digital Music</a> on Glitch’n: “A $5 modular drum circuit, a free online course, and how it grows into more.”'),
@@ -99,8 +100,9 @@ write("", "", f'<h1>Recently</h1>\n<ul class="recent">\n{items}\n</ul>',
 PROJECTS = [
     ("glitchn", "Glitch’n", ("glitchn.net", "https://www.glitchn.net"), "glitchn_poster.jpg", "Glitch’n poster",
      ["A community program that introduces teens and young adults to electronics through circuit bending. A weeklong summer course leads into paid internships as public facilitators and instructors.",
-      "Nearly sixty students finished the 2025 course; fourteen went on to paid internships."],
-     '<a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637">NSF AISL EAGER</a>, $296,239. Principal Investigator.'),
+      "Nearly sixty students finished the 2025 course; fourteen went on to paid internships.",
+      "Glitch’n AI adds the Glitch’n Neuron: a board with three weighted inputs, a leaky integrator and a spike output. Students tune its weights by hand until it detects a feature of their circuit’s sound, such as a burst of glitches or a change in rhythm, and changes how the circuit plays."],
+     '<a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2432637">NSF AISL EAGER</a>, $296,239, with a $59,082 supplement for Glitch’n AI, 2026–27. Principal Investigator.'),
     ("audiobulb", "A Curious Doubling of Terms", ("Bandcamp", "https://ab-seththorn.bandcamp.com/album/a-curious-doubling-of-terms"), "album.jpg", "A Curious Doubling of Terms album cover",
      ["Violin and experimental code, Audiobulb Records, September 2025.",
       "“Metaphysics” was played on BBC Radio 3’s <i>Night Tracks</i>. The album made Best of 2025 lists from Igloo Magazine and others."],
