@@ -4,7 +4,9 @@ a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-und
 a:hover,a:focus-visible{text-decoration-color:currentColor}
 header{position:absolute;top:48px;left:48px;display:flex;flex-direction:column}
 header .name{font-weight:600;margin-bottom:8px}
-header .row{display:flex;gap:16px}
+header .row{display:flex;gap:14px;align-items:center}
+header .icon{display:inline-flex;text-decoration:none}
+header .icon:hover{opacity:.6}
 main{margin:208px auto 120px;max-width:440px}
 h1,h2{font:inherit;font-weight:600;margin:0}
 p{margin:16px 0 0}
