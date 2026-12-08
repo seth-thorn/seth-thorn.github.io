@@ -1,20 +1,28 @@
 html{background:#F7F6F2}
-body{margin:0;padding:56px;color:#1E1E1E;font:15px/1.8 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;padding:48px;color:#1E1E1E;font:15px/1.8 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#9A9994}
 a:hover,a:focus-visible{text-decoration-color:currentColor}
-.col{max-width:440px;margin:0 auto}
-header{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
-main{margin:min(160px,18vh) 0 120px}
-h1{font:inherit;margin:0}
-p{margin:20px 0 0}
-ul{list-style:none;margin:40px 0 0;padding:0}
-li+li{margin-top:2px}
-.group{margin-top:40px}
-.group p{margin-top:0}
-figure{margin:40px 0 0}
-figure img,figure video{display:block;width:100%;height:auto;background:#ECEBE6}
-figcaption{margin-top:8px;color:#6B6B66;font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:40px}
-.grid img{display:block;width:100%;height:auto;background:#ECEBE6}
+header{position:absolute;top:48px;left:48px;display:flex;flex-direction:column}
+header .name{font-weight:600;margin-bottom:8px}
+main{margin:160px auto 120px;max-width:440px}
+h1,h2{font:inherit;font-weight:600;margin:0}
+p{margin:16px 0 0}
+ul{list-style:none;margin:0;padding:0}
 .quiet{color:#6B6B66}
-@media (max-width:640px){body{padding:28px}main{margin:12vh 0 80px}}
+p.link{margin-top:2px}
+.recent{margin-top:24px}
+.recent li{padding:14px 0;border-top:1px solid #DDDCD6}
+.recent .date{display:block;color:#6B6B66;font-size:13px}
+main.wide{max-width:none;margin-top:160px}
+.entry{display:grid;grid-template-columns:minmax(0,1fr) 440px minmax(0,1fr);column-gap:40px;margin-bottom:96px}
+.entry figure{grid-column:1;justify-self:end;align-self:start;width:min(280px,100%);margin:0}
+.entry figure img{display:block;width:100%;height:auto;background:#ECEBE6}
+.entry .text{grid-column:2;border-top:1px solid #1E1E1E;padding-top:14px}
+@media (max-width:900px){
+ body{padding:28px}
+ header{position:static}
+ main,main.wide{margin:64px 0 80px}
+ .entry{grid-template-columns:minmax(0,1fr);row-gap:20px;max-width:440px}
+ .entry figure{grid-column:1;justify-self:start;width:100%}
+ .entry .text{grid-column:1}
+}
